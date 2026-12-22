@@ -23,13 +23,13 @@ Check these declarations against the C/Fortran source code.
 */
 
 /* .C calls */
-extern void ADprobApproxInf(void *, void *, void *);
-extern void ADprobExactInf(void *, void *, void *);
-extern void ADprobN(void *, void *, void *, void *);
-extern void ADtestR(void *, void *, void *, void *);
-extern void roman2int(void *, void *, void *);
-extern void wgt_himed(void *, void *, void *, void *);
-extern void wgt_himed_i(void *, void *, void *, void *);
+extern void ADprobApproxInf(double *a, int *na, double *prob);
+extern void ADprobExactInf(double *a, int *na, double *prob);
+extern void ADprobN(double *a, int *na, int *nsample, double *prob);
+extern void ADtestR(double *x, int *n, double *adstat, double *pvalue);
+extern void roman2int(char** str, int* nchar, int* retval);
+extern void wgt_himed(double *x, int *n, double *w, double *res);
+extern void wgt_himed_i(double *x, int *n, int *iw, double *res);
 
 /* .Call calls */
 extern SEXP _DescTools_divs(SEXP);
